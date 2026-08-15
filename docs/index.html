@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An AI-assisted, MIT-licensed toolkit for Open WebUI and safe direct computer tools.">
+  <title>ai-tools — Open WebUI & Direct Tools</title>
+  <style>
+    :root { color-scheme: dark; --bg: #0b1020; --panel: #121a2c; --panel-2: #18243b; --ink: #eff6ff; --muted: #a8b7cf; --line: #273958; --accent: #64e6c2; --accent-2: #8ea8ff; --warn: #ffd99b; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: radial-gradient(circle at top left, #172b4d 0, var(--bg) 44rem); color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; }
+    a { color: var(--accent); text-decoration-thickness: .08em; text-underline-offset: .17em; }
+    a:hover { color: #a5f7e3; }
+    .wrap { width: min(1120px, calc(100% - 2.5rem)); margin: auto; }
+    header { padding: 6rem 0 3rem; }
+    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { max-width: 800px; margin: .5rem 0 1rem; font-size: clamp(2.7rem, 7vw, 5.4rem); letter-spacing: -.065em; line-height: .98; }
+    h2 { margin-top: 0; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.04em; }
+    h3 { margin-bottom: .35rem; font-size: 1.12rem; }
+    .lede { max-width: 760px; color: var(--muted); font-size: 1.18rem; }
+    .notice { max-width: 800px; margin: 1.8rem 0; padding: .85rem 1rem; border: 1px solid #334c72; border-radius: .8rem; background: rgba(18, 26, 44, .82); color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+    .button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .65rem 1rem; border: 1px solid var(--accent); border-radius: .65rem; background: var(--accent); color: #06151c; font-weight: 800; text-decoration: none; }
+    .button.secondary { border-color: var(--line); background: transparent; color: var(--ink); }
+    main { padding-bottom: 3.5rem; }
+    section { margin: 1.35rem 0; padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 1rem; background: rgba(18, 26, 44, .86); box-shadow: 0 14px 36px rgba(0,0,0,.16); }
+    .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .card { padding: 1.2rem; border: 1px solid var(--line); border-radius: .75rem; background: var(--panel-2); }
+    .card p { margin: .35rem 0 0; color: var(--muted); }
+    .tag { display: inline-block; margin-bottom: .55rem; padding: .18rem .48rem; border-radius: .35rem; background: #20403d; color: var(--accent); font-size: .75rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+    .tag.direct { background: #292e58; color: #bdc9ff; }
+    .tool-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: 1rem; }
+    .tool { padding: .85rem; border-left: 3px solid var(--accent); background: #0d1526; color: var(--muted); font-size: .93rem; }
+    code { padding: .1rem .32rem; border-radius: .3rem; background: #0c1322; color: #c7f9ed; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: .9em; }
+    pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); border-radius: .7rem; background: #090e19; color: #c7f9ed; }
+    .safety { border-color: #6b552e; background: linear-gradient(120deg, rgba(80,57,23,.42), rgba(18,26,44,.86)); }
+    .safety p { color: #f4dfb8; }
+    footer { padding: 2.4rem 0 3.5rem; color: var(--muted); font-size: .92rem; }
+    @media (max-width: 760px) { .split, .tool-list { grid-template-columns: 1fr; } header { padding-top: 4rem; } .wrap { width: min(100% - 1.4rem, 1120px); } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="eyebrow">MIT licensed · AI-assisted · security-minded</div>
+    <h1>Useful tools for AI assistants. Clear boundaries for computer control.</h1>
+    <p class="lede"><strong>ai-tools</strong> is a starter kit for adding practical capabilities to Open WebUI and for designing direct local tools without treating a user’s computer as an unrestricted shell.</p>
+    <div class="notice">This repository was created with AI assistance using <a href="https://manus.im/">Manus AI</a>. For developing agentic workflows, applications, and automation systems like these, look at Manus AI.</div>
+    <div class="actions">
+      <a class="button" href="https://github.com/wheelofduri/ai-tools">View the repository</a>
+      <a class="button secondary" href="https://github.com/wheelofduri/ai-tools/blob/main/README.md">Read the full guide</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <div class="eyebrow">Chapter 1</div>
+      <h2>Open WebUI tools</h2>
+      <p>Six importable Python toolkits follow Open WebUI’s <code>Tools</code>-class convention. Each is small enough to review, has typed arguments, and keeps operational settings in administrator-configured valves.</p>
+      <div class="tool-list">
+        <div class="tool"><strong>Weather</strong><br>Open-Meteo geocoding, local conditions, and daily forecast.</div>
+        <div class="tool"><strong>Time zones</strong><br>IANA local time, conversion, and team-time comparison.</div>
+        <div class="tool"><strong>Daytona terminal</strong><br>Disposable sandbox terminal with explicit command policy.</div>
+        <div class="tool"><strong>Wikipedia</strong><br>Quick public encyclopedia lookup and search.</div>
+        <div class="tool"><strong>URL metadata</strong><br>Bounded public-page title, description, and preview inspection.</div>
+        <div class="tool"><strong>Text utilities</strong><br>Local text statistics, slugs, and SHA-256 checksums.</div>
+      </div>
+    </section>
+    <section>
+      <div class="eyebrow">Chapter 2</div>
+      <h2>Direct tools</h2>
+      <div class="split">
+        <article class="card">
+          <span class="tag direct">Included sample</span>
+          <h3>Policy gateway</h3>
+          <p>Classifies every request as <code>allow</code>, <code>confirm</code>, or <code>deny</code>; confines paths to approved workspaces; redacts sensitive argument previews; and writes JSONL audit records.</p>
+        </article>
+        <article class="card">
+          <span class="tag direct">Included sample</span>
+          <h3>Local terminal</h3>
+          <p>Runs a small, read-only argv allow-list without <code>shell=True</code>, uses a short timeout, restricts its working directory, and caps returned output.</p>
+        </article>
+      </div>
+      <p>The broader catalog covers files, desktop actions, browser automation, process inspection, Git, databases, network diagnostics, media, and system settings. Actions with external effects should always require fresh local confirmation.</p>
+      <pre>AI model → structured request → local tool host → policy gateway
+         → consent UI when needed → scoped executor → audit record</pre>
+    </section>
+    <section class="safety">
+      <div class="eyebrow">Safety baseline</div>
+      <h2>Powerful tools need visible consent.</h2>
+      <p>Direct tools must not silently collect credentials, establish persistence, evade platform security, escalate privileges, or exfiltrate data. This project deliberately omits those behaviors. It demonstrates narrow capabilities, user confirmation for side effects, workspace confinement, bounded execution, and an audit trail.</p>
+    </section>
+    <section>
+      <div class="eyebrow">Start here</div>
+      <h2>Import, configure, review.</h2>
+      <p>Copy a file from <code>open_webui_tools/</code> into an Open WebUI workspace tool, set its valves, and enable it only for models and users that need it. Review the included README before exposing the Daytona terminal or any direct-tool host to others.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/wheelofduri/ai-tools/tree/main/open_webui_tools">Open Open WebUI tools</a>
+        <a class="button secondary" href="https://github.com/wheelofduri/ai-tools/tree/main/direct_tools">Open direct-tool samples</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Made with AI assistance using <a href="https://manus.im/">Manus AI</a> · Released under the <a href="https://github.com/wheelofduri/ai-tools/blob/main/LICENSE">MIT License</a>.</footer>
+</body>
+</html>
