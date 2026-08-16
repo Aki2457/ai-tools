@@ -26,6 +26,8 @@ The direct-tool examples use only the Python standard library. The Open WebUI fi
 
 ## Chapter 1 — Open WebUI Tools
 
+> **Standalone chapter:** Read the complete guide in [`docs/chapter-1-open-webui-tools.md`](docs/chapter-1-open-webui-tools.md).
+
 These tools are intended for Open WebUI’s native tool-calling flow. They have descriptive docstrings and type annotations, which allow the host to generate schemas that an AI model can use consistently. [1]
 
 | Tool file | Tool methods | Purpose | Configuration |
@@ -70,6 +72,8 @@ The package adds three low-risk, broadly applicable tools. Wikipedia lookup supp
 | Generate a slug or checksum | `text_utilities.py` | Operates locally on supplied text. |
 
 ## Chapter 2 — Direct Tools
+
+> **Standalone chapter:** Read the complete guide in [`docs/chapter-2-direct-tools.md`](docs/chapter-2-direct-tools.md).
 
 Direct tools are a separate class of capability. Unlike Open WebUI tools, they can interact with the user’s own device and therefore need explicit permission boundaries. This chapter provides a reusable policy gateway and a terminal implementation that runs on the **local machine only** after a tool host has authenticated the request.
 
