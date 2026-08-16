@@ -1,7 +1,7 @@
 """
 title: Public URL Metadata
 author: ai-tools contributors
-git_url: https://github.com/wheelofduri/ai-tools
+git_url: https://github.com/Aki2457/ai-tools
 description: Retrieves bounded title and description metadata from public HTTP(S) pages.
 required_open_webui_version: 0.4.0
 requirements: httpx,pydantic

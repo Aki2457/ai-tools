@@ -1,7 +1,7 @@
 """
 title: Text Utilities
 author: ai-tools contributors
-git_url: https://github.com/wheelofduri/ai-tools
+git_url: https://github.com/Aki2457/ai-tools
 description: Provides local text statistics, URL-safe slugs, and SHA-256 hashes.
 required_open_webui_version: 0.4.0
 requirements: pydantic

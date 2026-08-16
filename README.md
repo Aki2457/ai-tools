@@ -15,7 +15,7 @@ The Open WebUI tools are designed as one-file toolkits. In Open WebUI, open **Wo
 
 ```bash
 # Clone after the repository has been published
-git clone https://github.com/wheelofduri/ai-tools.git
+git clone https://github.com/Aki2457/ai-tools.git
 cd ai-tools
 
 # Validate the examples locally (Python 3.11+)

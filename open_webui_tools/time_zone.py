@@ -1,7 +1,7 @@
 """
 title: Time Zone Assistant
 author: ai-tools contributors
-git_url: https://github.com/wheelofduri/ai-tools
+git_url: https://github.com/Aki2457/ai-tools
 description: Converts and compares IANA time zones using Python's standard library.
 required_open_webui_version: 0.4.0
 requirements: pydantic

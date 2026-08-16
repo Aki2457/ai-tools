@@ -1,7 +1,7 @@
 """
 title: Open-Meteo Weather
 author: ai-tools contributors
-git_url: https://github.com/wheelofduri/ai-tools
+git_url: https://github.com/Aki2457/ai-tools
 description: Returns local current weather and a concise daily forecast through Open-Meteo.
 required_open_webui_version: 0.4.0
 requirements: httpx,pydantic

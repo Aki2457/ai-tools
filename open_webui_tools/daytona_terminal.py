@@ -1,7 +1,7 @@
 """
 title: Daytona Sandbox Terminal
 author: ai-tools contributors
-git_url: https://github.com/wheelofduri/ai-tools
+git_url: https://github.com/Aki2457/ai-tools
 description: Executes small, policy-limited commands inside a disposable Daytona sandbox.
 required_open_webui_version: 0.4.0
 requirements: daytona,pydantic

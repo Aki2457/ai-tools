@@ -1,7 +1,7 @@
 """
 title: Wikipedia Lookup
 author: ai-tools contributors
-git_url: https://github.com/wheelofduri/ai-tools
+git_url: https://github.com/Aki2457/ai-tools
 description: Searches Wikipedia and returns concise public encyclopedia summaries.
 required_open_webui_version: 0.4.0
 requirements: httpx,pydantic
